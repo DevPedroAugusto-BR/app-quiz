@@ -50,7 +50,7 @@ Após finalizar as respostas, o estado da aplicação é totalmente reiniciado, 
 
 ## 📱 Screenshot do App
 
-Você pode adicionar um print do app aqui. Basta colocar a imagem na pasta do seu projeto (por exemplo, em `assets/`) e referenciar assim:
+Estas são as imagens do app em funcionamento. Cada pergunta é um estado, e ao chegar ao estado absorvente, podemos reiniciar a aplicação.
 
 <p align="center">
   <img src="./screenshots/matematica.png" width="45%" />
@@ -115,4 +115,4 @@ Este projeto foi criado apenas para fins de estudo.
 
 ---
 
-Se quiser, posso **adicionar automaticamente o print** ao README caso você me envie a imagem!
+Obrigado por acompanhar este projeto!
