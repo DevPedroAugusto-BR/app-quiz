@@ -52,9 +52,16 @@ Após finalizar as respostas, o estado da aplicação é totalmente reiniciado, 
 
 Você pode adicionar um print do app aqui. Basta colocar a imagem na pasta do seu projeto (por exemplo, em `assets/`) e referenciar assim:
 
-```md
-![Screenshot do App](assets/screenshot.png)
-```
+<p align="center">
+  <img src="./screenshots/matematica.png" width="45%" />
+  <img src="./screenshots/portugues.png" width="45%" />
+</p>
+
+<p align="center">
+  <img src="./screenshots/ciencias.png" width="45%" />
+  <img src="./screenshots/resultado.png" width="45%" />
+</p>
+
 
 ---
 
